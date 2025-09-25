@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./stylr.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <div class="cointainer">
+        <div class="subcointainer1">
+            <img src="data:image/png;base64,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" alt="">
+        </div>
+        <div class="subcointainer2">
+            <div class="sub">
+                <p1>Cakes & Pastery</p>
+            </div>
+            <div class="sub">
+                <p1>Theam Cakes</p>
+            </div>
+            <div class="sub">
+                <p1>Photo Cakes</p>
+            </div>
+            <div class="sub">
+                <p1>Snacks</p>
+            </div>
+            <div class="sub">
+                <p1>Deserts</p>
+            </div>
+            <div class="sub">
+                <p1>Dry Fruits</p>
+            </div>
+            <div class="sub">
+                <p1>About Us</p>
+            </div>
+            <div class="sub">  
+                <i class="bi bi-cart2" style="background-color: #ff6000;color: white; font-size: 20px;"></i>
+            </div>
+        </div>
+        
+    </div>
+    <div class="cointainer1">
+        <p><b>Home Delivery  Available 45 Mins to 1 Hour! 8.30 AM – 9.30 PM</b></p>
+    </div>
+    <div class="cointainer2">
+        <div class="sub1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQdOa299bJ4TF6xE3LLK7FqJxUIyD8kxUQXw&s" alt="">
+            <p>Red Velvet</p>
+        </div>
+        <div class="sub1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Qzi0gOyS8kkUkWz01vC6O3Z1Ugaf5SVV2g&s" alt="">
+            <p>Six Wonders</p>       
+        </div>
+        <div class="sub1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9BSnxL_YN8K2zP1uS0WbqlM3VzWdravOQ_w&s" alt="">
+            <p>Fruit Forest</p>
+        </div>
+        <div class="sub1">
+            <img src="https://mioamoreshop.com/_next/image?url=https%3A%2F%2Fapi.mioamoreshop.com%2Fstorage%2F3053%2FRegal-Glory.png&w=640&q=75" alt="">
+            <p>Pure Chocolate</p>
+        </div>
+        <div class="sub1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTTJAYwiOdamyzJraxByeu9Xc8Z7x4z8UiDg&s" alt="">
+            <p>Pineapple Pastery</p>
+        </div>
+        <div class="sub1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUZEkTKKvr1yGP9l7J3kC7Sa8nUewsJqpp6A&s" alt="">
+            <p>Celebration</p>
+        </div>
+        <div class="sub1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnOaN8DA26-wGTAOVGXVwO3g5bDI6BsLO7Uw&s" alt="">
+            <p>Black Forest</p>
+        </div>
+        <div class="sub1">
+            <img src="https://assets.giftalove.com/resources/common/giftimages/largeimage/blissful-rasmalai-cake.jpg" alt="">
+            <p>Rasmali</p>
+        </div>
+    </div><br><br>
+    <div class="cointainer3">
+        <div class="sub2">
+            <img src="https://queen.com.au/wp-content/uploads/2019/09/Fluffy-Vegan-Vanilla-Birthday-Cake-WEB.jpg" alt="">
+        </div>
+        <div class="sub3">
+            <img src="https://media.istockphoto.com/id/919491828/vector/big-set-of-hand-drawn-doodle-cartoon-objects-and-symbols-on-the-birthday-party-design-holiday.jpg?s=612x612&w=0&k=20&c=_8UybccN17zyVsbdRpv2serRWOHKJ0J1S0DWgHb_CSk=" alt=""><br>
+            <h2>Photo Cake</h2><br>
+            <h3>Memories On Pastery</h3>
+        </div>
+    </div><br>
+    <div class="cointainer4">
+            <p2><b>What's New ?</b></p>
+    </div><br>
+    <div class="cointainer5">
+        <button class="btn1">Easter Eggs</button>
+        <button class="btn">Rich Plum Cake</button>
+        <button class="btn">Croissant</button>
+        <button class="btn">Rusk</button>
+        <button class="btn">Single pcs</button>
+        <button class="btn">Desserts</button>
+    </div><br>
+    <div class="cointainer6">
+        <div class="sub4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi-9_YXw3_XUf3NfSN-cCH5mKnW_GVgRBIpQ&s" alt="">
+            <p>1st</p>
+        </div>
+        <div class="sub4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9c7hA8_JEmsXxoB2Wk3fPEh88W8Jv0C-xPQ&s" alt="">
+            <p>Six Months</p>       
+        </div>
+        <div class="sub4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDZFzx2BO_bgQkp4gWMFvpse7iLgK2s1Ic46CyMTxhnhuZ9jemHb3L5Cd-GUyTzKo1Nbw&usqp=CAU" alt="">
+            <p>Budjet Step</p>
+        </div>
+        <div class="sub4">
+            <img src="https://cdn-efohi.nitrocdn.com/nzhjCTbLRQsVpZZpEWBzEjrDSwxMfKMK/assets/images/optimized/rev-ce7d050/yummycake.in/wp-content/uploads/2015/03/jungle-animal-theme-cake.png" alt="">
+            <p>Animal Theam</p>
+        </div>
+        <div class="sub4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScOGcbrJK6mPk0CTTuUqJK2HyBguJck_U3IA&s" alt="">
+            <p>Aqua Theam</p>
+        </div>
+        <div class="sub4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnBrZ9WDmMqjmvPdVrQFmZ4c42oMm8EjlFnw&s" alt="">
+            <p>Baby Shark</p>
+        </div>
+        <div class="sub4">
+            <img src="https://i.pinimg.com/736x/47/4f/84/474f846717b5144342fcf401a85fe89f.jpg" alt="">
+            <p>Baby Shower</p>
+        </div>
+        <div class="sub4">
+            <img src="https://www.fnp.com/images/pr/l/v20230414221922/sweet-barbie-chocolate-cake_1.jpg" alt="">
+            <p>Barbie doll</p>
+        </div>
+        <div class="sub4">
+            <img src="https://i.pinimg.com/originals/3f/d3/ee/3fd3ee662d69f9661daf874a113a7d30.jpg" alt="">
+            <p>Boss Baby</p>
+        </div>
+    </div><br>
+    <div class="cointainer7">
+        <div class="sub5">
+            <div class="sub6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOME3j55AwQVsAokwF6jsyBpfgL03bagJx9g&s" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Exotic Fruit</h4><br>
+                <button class="btn2">Fruits</button><br><br>
+                <p>Birthday Cake</p>
+            </div>
+        </div>
+        <div class="sub8">
+            <div class="sub6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiOYoj__ybaJeP3JxRZCoepR9w5bpcPrDVNA&s" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Regular Cake</h4><br>
+                <button class="btn3">Chocolate</button><br><br>
+                <p>Delecious chaco</p>
+            </div>
+        </div>
+        <div class="sub9">
+            <div class="sub6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOX2YyS0W1LnrD5eyd-7Q9kvO1JGvE80AXXA&s" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Burger</h4><br>
+                <button class="btn3">Burger</button><br><br>
+                <p>with chicken & cheese</p>
+               </div>
+        </div>
+        <div class="sub10">
+            <div class="sub6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoYEfrnkRMFzCDTpfJyvymWZM5pfXDo2s4YQ&s" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Mousse & cheese</h4><br>
+                <button class="btn3">Mousse</button><br><br>
+                 <p>chocolate & cherry</p>
+            </div>
+        </div>
+        <div class="sub11">
+            <div class="sub6">
+                <img src="https://www.justbake.in/userfiles/blueberry-special-cake-37.jpg" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Special Cakes</h4><br>
+                <button class="btn3">Special</button><br><br>
+                <p>With love to special one</p>
+            </div>
+        </div>
+        <div class="sub12">
+            <div class="sub6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQSHaupPQIFQ9WsAyZ3InN2RTBOLB6W8214w&s" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Brownie</h4><br>
+                <button class="btn3">Brownie</button><br><br>
+                 <p>chocolate & milk</p>
+            </div>
+        </div>
+        <div class="sub13">
+            <div class="sub6">
+                <img src="https://assets.winni.in/product/primary/2021/8/53442.jpeg?dpr=2&w=220" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Premiume Cakes</h4><br>
+                <button class="btn3">Premium</button><br><br>
+                 <p>Blueberry & Nuts</p>
+            </div>
+        </div>
+        <div class="sub14">
+            <div class="sub6">
+                <img src="https://www.thesugarandspice.com/cdn/shop/files/CopyofLSD07524.png?v=1741764906" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Puff</h4><br>
+                <button class="btn3">Puff</button><br><br>
+                <p>Egg & Vegies</p>
+            </div>
+        </div>
+        <div class="sub15">
+            <div class="sub6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCq1Z7fFqhsfC9RYEc_IQjMSJN8OnYt2ggSg&s" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Photo Cake</h4><br>
+                <button class="btn3">Cakes</button><br><br>
+                <p>Customized Cakes</p>
+            </div>
+        </div>
+    </div><br>
+    <div class="cointainer8">
+        <div class="sub16">
+            <img src="https://www.fnp.com/images/pr/l/v20230414221922/sweet-barbie-chocolate-cake_1.jpg" alt="">
+            <p><b>Barbie doll</b></p>
+        </div>
+        <div class="sub16">
+            <img src="https://creamone.com/wp-content/uploads/2023/03/Butterfly-theme-cake-1300x1300.jpg" alt="">
+            <p><b>Butterfly Cake</b></p>
+        </div>
+        <div class="sub16">
+            <img src="https://i1.wp.com/cakesmash.in/wp-content/uploads/2022/08/CSCocomelon007.jpeg?w=1080&ssl=1" alt="">
+            <p><b>Melon Cake</b></p>
+        </div>
+    </div><br>
+    <div class="cointainer9">
+      <div class="cointainer10">
+        <div class="sub5">
+            <div class="sub6">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.y-OfDrvfCBnyTOy4j8-8LgHaE8?pid=Api&P=0&h=180" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Donuts</h4><br>
+                <button class="btn2">Donut</button><br><br>
+                <p>Chocolate Donut</p>
+            </div>
+        </div>
+        <div class="sub8">
+            <div class="sub6">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.33XiTji_o9X_vdy0kiy47QHaE8?pid=Api&P=0&h=180" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Sandwich</h4><br>
+                <button class="btn3">Sandwich</button><br><br>
+                <p>Veg & Chicken</p>
+            </div>
+        </div>
+        <div class="sub9">
+            <div class="sub6">
+                <img src="https://cdn.pixabay.com/photo/2023/06/04/21/27/cookies-8040940_960_720.jpg" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Cookies</h4><br>
+                <button class="btn3">Cookies</button><br><br>
+                <p>Cispy Cookies</p>
+               </div>
+        </div>
+        <div class="sub10">
+            <div class="sub6">
+                <img src="https://cdn.pratico-pratiques.com/app/uploads/sites/3/2018/08/20200305/mini-pizzas-pepperoni-fromage.jpeg" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Mini Pizza</h4><br>
+                <button class="btn3">Mini Pizza</button><br><br>
+                 <p>Toste & cherry</p>
+            </div>
+        </div>
+        <div class="sub11">
+            <div class="sub6">
+                <img src="https://www.cocoaandheart.co.uk/wp-content/uploads/2023/04/Nestle-KitKat-Chocolate-Bar-Cocoa-Heart.jpg" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Chocolates</h4><br>
+                <button class="btn3">Chocolates</button><br><br>
+                <p>With love to special one</p>
+            </div>
+        </div>
+        <div class="sub12">
+            <div class="sub6">
+                <img src="https://i.ytimg.com/vi/nGSdUt-KLPk/maxresdefault.jpg" alt="">
+            </div>
+            <div class="sub7">
+                <h4>Dream Cake</h4><br>
+                <button class="btn3">Cake</button><br><br>
+                <p>chocolate & milk</p>
+            </div>
+        </div>
+      </div>
+      <div class="cointainer11">
+        <img src="https://paintingvalley.com/drawings/cupcake-black-and-white-drawing-1.jpg" alt=""><br>
+        <h1>Snacks</h1><br>
+        <p5>"Delecious treat for every</p5>
+        <p5>craving"</p5>
+      </div>
+    </div><br><br><br>
+    <div class="cointainer12">
+        <p>Copyright © 2025 All Rights Reserved Powered by Amma's pastries</p>
+    </div>
+    
+
+    
+</body>
+</html>
